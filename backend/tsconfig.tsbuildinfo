@@ -1,0 +1,1 @@
+{"root":["./src/config.ts","./src/db.ts","./src/index.ts","./src/models/accounts.ts","./src/models/user.ts","./src/routes/account.ts","./src/routes/mainroutes.ts","./src/routes/user.ts","./src/utils/bloomfilter.ts","./src/utils/middleware.ts","./src/utils/transfermoney.ts"],"version":"5.9.2"}
